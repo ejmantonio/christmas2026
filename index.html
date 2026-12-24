@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#153b30">
+<meta name="description" content="Five little Christmas games and a surprise letter for Ja.">
+<title>Christmas with Ja</title>
+<style>
+:root{--forest:#143b31;--ink:#123b30;--cream:#fff9ed;--gold:#f0d193;--red:#9d4245;--muted:#72746b;--line:#e9dfcd}
+*{box-sizing:border-box}body{margin:0;color:var(--cream);background:radial-gradient(ellipse at 75% 10%,#285647 0%,transparent 50%),linear-gradient(135deg,#0d2b24,#153b31 65%,#112d27);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100dvh;overflow-x:hidden}
+button{font:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:3px solid #d38e36;outline-offset:4px}button:disabled{cursor:default}button,input{font-family:inherit}
+.shell{position:relative;z-index:1;max-width:1100px;padding:30px 26px 42px;margin:auto}.masthead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff24;padding-bottom:18px;gap:14px}.brand{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-size:20px}.brandmark{font-size:25px;color:var(--gold)}.date{font-size:13px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+.layout{display:grid;grid-template-columns:0.86fr 1.14fr;gap:54px;align-items:center;min-height:625px;padding-top:42px}.intro{position:relative}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-weight:700}.intro h1{font-family:Georgia,serif;font-size:clamp(3.3rem,6.2vw,5.5rem);line-height:.99;font-weight:400;margin:20px 0 24px;letter-spacing:-.045em}.intro h1 em{display:block;font-weight:400;color:var(--gold)}.intro p{font-size:17px;line-height:1.8;color:#d3e2d5;max-width:360px}.intro .note{color:#b5cbbf;font-size:14px;margin-top:24px}.art{height:120px;position:relative;display:flex;align-items:center;margin:32px 0 0;gap:20px}.art .ornament{position:relative;border:1px solid #e7cb94;border-radius:50%;height:71px;width:71px;background:radial-gradient(at 30% 25%,#da9693,#9d4245 50%,#723336);box-shadow:0 14px 30px #0004;display:grid;place-items:center;font-size:27px;color:#ffedc5}.art .ornament:nth-child(2){width:46px;height:46px;margin-top:55px;background:radial-gradient(at 30% 25%,#ffecb6,#d4a657 60%,#9b7538);color:#5c4220;font-size:20px}.art .ornament:nth-child(3){width:60px;height:60px;margin-top:-20px;background:radial-gradient(at 30% 25%,#80b39d,#306f5c 60%,#144838);font-size:24px}.ornament:before{content:"";position:absolute;top:-10px;width:21px;height:12px;background:#d1b173;border-radius:4px 4px 1px 1px}.ornament:after{content:"";position:absolute;bottom:calc(100% + 10px);height:60px;width:1px;background:#e5c68c66}.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.snow span{position:absolute;top:-20px;border-radius:50%;background:#fff;opacity:.45;animation:fall linear infinite}@keyframes fall{to{transform:translate(30px,110vh)}}
+.card{background:var(--cream);color:var(--ink);border-radius:24px;padding:29px;box-shadow:0 26px 70px #0005;border:1px solid #fff8;min-height:590px;position:relative;display:flex;flex-direction:column}.progress{display:flex;align-items:center;gap:8px;padding-bottom:22px;border-bottom:1px solid var(--line)}.step{display:flex;align-items:center;gap:7px;color:#919187;font-size:12px;font-weight:650;white-space:nowrap}.step i{width:25px;height:25px;display:grid;place-items:center;border:1px solid #d6cfbe;border-radius:50%;font-size:12px;font-style:normal;background:#fffdf6}.step.current{color:var(--ink)}.step.current i{color:white;background:var(--ink);border-color:var(--ink)}.step.done{color:#47755f}.step.done i{background:#dbe9db;border-color:#dbe9db}.track{height:1px;background:#dacfb9;flex:1}.screen{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:25px;justify-content:center;min-height:435px}.screen h2{font-family:Georgia,serif;font-size:clamp(1.85rem,3.4vw,2.55rem);font-weight:400;letter-spacing:-.035em;margin:8px 0 10px}.screen p{color:#637065;max-width:410px;margin:0 0 18px;line-height:1.6;font-size:15px}.screen .kicker{font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:730;color:#9d4245}.button{background:var(--forest);color:white;border:0;border-radius:12px;padding:15px 26px;font-weight:700;box-shadow:0 5px 0 #0b2720;transition:transform .15s,background .15s;min-height:50px}.button:hover{background:#215644;transform:translateY(-1px)}.button:active{transform:translateY(3px);box-shadow:0 2px 0 #0b2720}.button.secondary{background:#efe5d1;color:#183b31;box-shadow:none;border:1px solid #dfd1b2}.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.hint{font-size:13px;color:#67746b;min-height:20px;margin:14px 0 8px}.gift{position:relative;height:155px;width:180px;margin:16px auto 20px;filter:drop-shadow(0 15px 11px #775a362b)}.gift .base{position:absolute;bottom:0;left:17px;right:17px;height:104px;background:repeating-linear-gradient(135deg,#b94847 0 19px,#b64a48 19px 34px);border-radius:5px}.gift .lid{position:absolute;left:5px;right:5px;height:35px;background:#cf615c;top:41px;border-radius:5px;box-shadow:0 5px 0 #6a22292b}.gift .ribbon{position:absolute;top:41px;bottom:0;left:77px;width:26px;background:#f2cc81}.gift .bow{position:absolute;top:9px;left:51px;width:41px;height:41px;border:10px solid #deb36c;border-radius:50% 50% 5px 50%;transform:rotate(13deg)}.gift .bow:after{content:"";position:absolute;left:19px;top:-20px;width:25px;height:23px;border:10px solid #deb36c;border-radius:50% 50% 50% 5px;transform:rotate(-28deg)}.gift .tag{position:absolute;z-index:2;left:109px;top:93px;background:#fdf0d1;color:#745742;font-family:Georgia,serif;font-size:15px;transform:rotate(9deg);padding:7px 8px;border-radius:3px}
+.memory{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;width:min(100%,354px);margin:4px auto 0}.tile{aspect-ratio:1;min-width:0;border:1px solid #b1c4b2;border-radius:10px;background:#e5ebdf;color:#306351;font-size:28px;transition:transform .15s,background .15s;display:grid;place-items:center;line-height:1}.tile:hover:not(:disabled){transform:translateY(-2px);background:#d8e5d7}.tile.open{background:#ffefd0;border-color:#e2be7c}.tile.match{background:#d2e1c6;border-color:#a6c69c}.tile .back{font-size:22px;color:#8eaa93}.maze{display:grid;grid-template-columns:repeat(7,1fr);aspect-ratio:1;width:min(100%,249px);gap:3px;background:#e1d9c7;border:3px solid #e1d9c7;border-radius:10px;overflow:hidden;touch-action:none}.cell{background:#fffaf1;display:grid;place-items:center;font-size:clamp(15px,4vw,25px);border-radius:3px;line-height:1}.wall{background:#285b49;background-image:linear-gradient(135deg,#ffffff0c 0 45%,transparent 45%)}.player{background:#edcd8b}.goal{background:#f5e3c3}.dpad{display:grid;grid-template-columns:repeat(3,46px);grid-template-rows:repeat(2,38px);gap:4px;margin:13px auto 0}.dpad button{border:1px solid #d7c9ac;border-radius:8px;background:#f2e9d7;color:var(--ink);font-size:20px;line-height:1}.dpad button:hover{background:#e6d7b9}.dpad button:first-child{grid-column:2}.dpad button:nth-child(2){grid-column:1;grid-row:2}.dpad button:nth-child(3){grid-column:2;grid-row:2}.dpad button:nth-child(4){grid-column:3;grid-row:2}
+.slots,.letters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:13px 0}.slot,.letter{width:48px;height:52px;display:grid;place-items:center;border-radius:9px;font-weight:800;font-size:23px}.slot{background:#eee9dc;border:1px dashed #b7ab91;color:#214b3a}.slot.filled{background:#dce9d9;border:1px solid #aec6ae}.letter{background:#fffaf1;color:#8f3a3b;border:1px solid #dfcaad;box-shadow:0 4px 0 #e2cfad}.letter:disabled{opacity:.32;box-shadow:none}.letter:not(:disabled):hover{background:#fae7be}.envelope{position:relative;background:#e4c184;width:190px;height:125px;border-radius:7px;margin:20px 0 26px;box-shadow:0 10px 20px #5b43272a;overflow:hidden}.envelope:before{content:"";position:absolute;inset:0;background:#f0d39b;clip-path:polygon(0 0,100% 0,50% 67%)}.envelope:after{content:"♥";position:absolute;top:50px;left:79px;background:var(--red);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:white;box-shadow:0 3px 0 #702e32;font-size:19px}.letterpaper{text-align:left;max-width:460px;color:#34483d;padding:0 2px}.letterpaper p{font-family:Georgia,serif;font-size:17px;line-height:1.65;margin:0 0 14px;color:#3e5044}.letterpaper .signature{color:var(--red);font-style:italic;font-size:20px}.letterpaper .salutation{font-weight:bold}.footer{border-top:1px solid #ffffff24;padding-top:18px;display:flex;justify-content:space-between;color:#b5cbbf;font-size:12px;gap:12px}.quiet{border:none;background:none;color:#b5cbbf;text-decoration:underline;font-size:12px;padding:0}.success{color:#47755f;font-weight:700}.celebrate{font-size:51px;margin:10px 0 16px;animation:pop .4s ease}@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}.confetti{position:fixed;z-index:5;pointer-events:none;inset:0;overflow:hidden}.confetti i{position:absolute;top:-20px;width:10px;height:15px;animation:drop 2.5s ease-in forwards}@keyframes drop{to{transform:translate(var(--dx),110vh) rotate(600deg);opacity:0}}
+@media(max-width:810px){.layout{gap:28px;grid-template-columns:0.8fr 1.2fr}.shell{padding:20px}.intro h1{font-size:3.4rem}.card{padding:21px}.step{font-size:11px}.step i{width:22px;height:22px}.track{min-width:4px}}
+@media(max-width:620px){.shell{padding:18px 15px 24px}.masthead{padding:0 3px 15px}.brand{font-size:18px}.date{font-size:10px;letter-spacing:1px}.layout{display:flex;flex-direction:column;gap:23px;padding-top:26px;min-height:0;align-items:stretch}.intro{text-align:center}.intro h1{font-size:3rem;margin:12px 0;line-height:1.02}.intro h1 em{display:inline}.intro p{margin:0 auto;line-height:1.6;font-size:15px}.intro .note,.art{display:none}.card{min-height:510px;border-radius:20px;padding:19px 15px}.progress{gap:5px;padding-bottom:16px}.step{gap:4px}.step i{width:21px;height:21px}.screen{padding-top:18px;min-height:422px}.footer{margin-top:26px}.letterpaper p{font-size:16px}.slot,.letter{width:43px;height:48px}.memory{width:min(100%,302px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;transition:none!important}.snow,.confetti{display:none}}
+
+.progress{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;text-align:center}
+.progress .track{display:none}.progress .step{display:flex;flex-direction:column;gap:5px;font-size:12px}.progress .step i{width:27px;height:27px}
+.photo-area{display:flex;align-items:flex-start;gap:14px;max-width:100%;margin:4px auto 0}
+.photo-puzzle{width:clamp(178px,32vw,255px);display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding:2px;background:#af9f85;border-radius:8px;overflow:hidden}
+.photo-tile{aspect-ratio:5/7;background-image:url('dumaguete.webp');background-size:400% 400%;background-repeat:no-repeat;border:0;padding:0;position:relative;min-width:0;border-radius:1px}
+.photo-tile.selected{outline:3px solid #f9d071;outline-offset:-3px;z-index:1;filter:brightness(1.18)}
+.photo-tile>span{position:absolute;bottom:2px;right:2px;background:#183b31e6;color:#fff;border-radius:3px;font-size:10px;font-weight:700;min-width:17px;padding:2px}
+.photo-reference{width:85px;display:flex;flex-direction:column;gap:8px;align-items:center}
+.photo-reference img{display:block;width:100%;border-radius:7px;border:2px solid #e7d7b7}
+.photo-reference>span{font-size:12px;color:#637065}
+.small-btn{width:100%;border:1px solid #dbc7a3;background:#f1e3c7;border-radius:7px;color:#234a39;font-weight:700;padding:8px 4px;font-size:12px;min-height:38px}
+.slot-machine{padding:15px 15px 19px;background:linear-gradient(145deg,#a74748,#773332);border:3px solid #e5ba74;border-radius:21px;box-shadow:0 8px 0 #662c2c,0 13px 18px #492a2829;margin:7px 0 24px;width:min(100%,345px)}
+.lights{color:#ffe5a9;font-size:20px;letter-spacing:5px;margin-bottom:9px}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:9px;background:#451c24;border:2px solid #f0cf8d;border-radius:12px}
+.reel{display:grid;place-items:center;aspect-ratio:1;background:linear-gradient(#dfd9cc,#fff9ed 25% 75%,#dfd9cc);border-radius:7px;overflow:hidden}
+.reel-emoji{font-size:clamp(32px,7vw,45px);line-height:1}
+.coffee-logo{width:59px;height:59px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#00754a;border:3px solid #00754a;box-shadow:inset 0 0 0 2px white;color:white;border-radius:50%;font-size:23px;line-height:1}
+.coffee-logo small{font-size:7px;letter-spacing:.15px;font-weight:850;margin-top:3px}
+.uniqlo-logo{width:54px;height:54px;background:#e52229;color:white;display:grid;place-content:center;font-weight:900;font-size:22px;letter-spacing:-1px;line-height:1.02;font-family:Arial,sans-serif;text-align:center}
+.slot-dots{display:flex;gap:9px;justify-content:center;margin-top:14px}.slot-dots i{width:9px;height:9px;border-radius:50%;background:#efc77b}.slot-dots i.used{background:#592a28}
+.rolling .reel{animation:reel-pulse .13s alternate infinite}@keyframes reel-pulse{from{filter:blur(1px);transform:translateY(-2px)}to{filter:blur(0);transform:translateY(2px)}}
+.wheel-wrap{position:relative;max-width:100%;margin:13px auto 24px;width:min(100%,282px);aspect-ratio:1}
+.wheel{width:100%;height:100%;border:7px solid #e5b967;border-radius:50%;position:relative;background:conic-gradient(from -45deg,#d7b878 0deg 90deg,#a74548 90deg 180deg,#d7b878 180deg 270deg,#28604f 270deg 360deg);transition:transform 3.8s cubic-bezier(.13,.8,.21,1);box-shadow:0 7px 0 #ab843e,0 14px 25px #6a472832;overflow:hidden}
+.wheel-pointer{position:absolute;z-index:3;left:50%;top:-11px;transform:translateX(-50%);width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:32px solid #9d4245;filter:drop-shadow(0 2px 0 #f3d696)}
+.wheel-label{position:absolute;width:35%;height:35%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;line-height:1.15;color:#173b2b;text-align:center}
+.wheel-label span{font-size:30px}.wheel-label b{max-width:84px}.wheel-label-0{top:2%;left:32.5%}.wheel-label-1{right:2%;top:32.5%;transform:rotate(90deg);color:#fff7e5}.wheel-label-2{bottom:2%;left:32.5%;transform:rotate(180deg)}.wheel-label-3{left:2%;top:32.5%;transform:rotate(270deg);color:#fff7e5}
+.hub{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#f8db9b;border:3px solid #c99b50;border-radius:50%;width:48px;height:48px;display:grid;place-items:center;color:#a34348;font-size:24px;box-shadow:0 3px 4px #3d27284a}
+.reward{background:#f3e3c0;color:#754730;border:1px solid #e1c18b;border-radius:9px;padding:9px 13px;margin:0 0 16px;font-size:14px;font-weight:700}.button:disabled{opacity:.65;transform:none;box-shadow:0 2px 0 #0b2720}
+@media(max-width:620px){.progress{gap:3px}.progress .step{font-size:11px}.progress .step i{width:24px;height:24px}.photo-area{gap:9px;align-items:flex-start}.photo-puzzle{width:clamp(184px,63vw,247px)}.photo-reference{width:68px}.photo-reference>span,.small-btn{font-size:11px}.wheel-wrap{width:min(100%,249px)}.coffee-logo{width:49px;height:49px}.coffee-logo small{font-size:6px}.uniqlo-logo{width:47px;height:47px;font-size:20px}}
+
+/* Square, non-destructive crop of the original photo. */
+.photo-puzzle{width:clamp(190px,34vw,280px);aspect-ratio:1}
+.photo-tile{aspect-ratio:1;background:none;overflow:hidden}
+.photo-piece{position:absolute;width:400%;height:400%;background:url('dumaguete.webp') center 60% / cover no-repeat;pointer-events:none;display:block}
+.photo-tile>span{z-index:2}
+.photo-reference img{aspect-ratio:1;object-fit:cover;object-position:center 60%}
+.word-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;width:min(100%,238px);margin:1px auto 9px}
+.word-cell{display:grid;place-items:center;aspect-ratio:1;border:1.5px solid #d8cab1;border-radius:9px;background:#f3eee2;color:#234d3d;font-size:21px;font-weight:800}
+.word-cell.active{border:1.5px solid #b99a61;background:#fffaf0}
+.word-cell.active.filled{border:2px solid #b74c4f}
+.word-cell.exact,.word-key.exact,.word-legend i.exact{background:#2a6851;border-color:#2a6851;color:#fff}
+.word-cell.present,.word-key.present,.word-legend i.present{background:#d4aa54;border-color:#d4aa54;color:#2f2719}
+.word-cell.absent,.word-key.absent,.word-legend i.absent{background:#787e74;border-color:#787e74;color:#fff}
+.word-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;font-size:11px;color:#5c685e;margin:3px 0 12px}
+.word-legend span{display:flex;align-items:center;gap:4px;white-space:nowrap}
+.word-legend i{display:inline-block;border-radius:3px;width:13px;height:13px}
+.word-keyboard{width:min(100%,405px);display:flex;flex-direction:column;gap:5px}
+.key-row{display:flex;justify-content:center;gap:4px}
+.word-key{display:grid;place-items:center;min-width:0;width:9.2%;height:39px;padding:0;background:#eee4d0;color:#254d3d;border:1px solid #dfceb0;border-radius:6px;font-size:14px;font-weight:800;touch-action:manipulation}
+.word-key:not(:disabled):hover{filter:brightness(.94)}
+.word-key.action-key{width:15%;font-size:11px}
+.word-status{margin:12px 0 7px}
+.kiss-win{color:#9d4245;font-family:Georgia,serif;font-size:23px;display:inline-block;margin-bottom:5px}
+.kiss-shower{pointer-events:none;position:fixed;inset:0;z-index:10;overflow:hidden}
+.kiss-shower span{position:absolute;top:-65px;animation:kiss-fall linear forwards;will-change:transform}
+@keyframes kiss-fall{0%{transform:translate(0,-70px) rotate(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translate(var(--drift),120vh) rotate(var(--turn));opacity:0}}
+@media(max-width:620px){.photo-puzzle{width:clamp(178px,63vw,248px)}.word-grid{width:min(100%,215px);gap:4px}.word-cell{font-size:19px}.word-keyboard{width:100%}.key-row{gap:3px}.word-key{height:38px;font-size:13px}.word-key.action-key{font-size:10px}.word-legend{font-size:10px;gap:6px}}
+@media(prefers-reduced-motion:reduce){.kiss-shower{display:none}}
+
+.memory-timer{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 10px;width:min(100%,354px);text-align:left;margin:0 0 10px;font-size:13px;color:#607064;font-weight:650}
+.memory-timer strong{font-variant-numeric:tabular-nums;font-size:20px;color:#21503b}
+.memory-timer strong.urgent{color:#a6383b}
+.timer-track{height:7px;background:#e8ddc8;border-radius:5px;overflow:hidden;grid-column:1/-1}
+#timer-bar{height:100%;width:100%;background:linear-gradient(90deg,#ad4548,#d6ad55,#477c60);border-radius:5px;transition:width .2s linear}
+
+.header-tools{display:flex;align-items:center;gap:14px}
+.music-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;background:#ffffff0b;border:1px solid #e8d2a060;color:#ffe7b5;padding:8px 11px;border-radius:9px;font-size:13px;font-weight:650;min-height:36px}
+.music-toggle:hover{background:#ffffff17}.music-toggle[aria-pressed=true]{background:#eed096;color:#16392c;border-color:#eed096}
+.music-toggle span:first-child{font-size:17px;line-height:1}
+@media(max-width:620px){.header-tools{gap:6px;flex-direction:column;align-items:flex-end}.music-toggle{font-size:11px;min-height:34px;padding:5px 8px}.header-tools .date{display:none}}
+</style></head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<main class="shell">
+ <header class="masthead"><div class="brand"><span class="brandmark">✳</span> Christmas with Ja</div><div class="header-tools"><button class="music-toggle" type="button" id="music-toggle" aria-pressed="false" aria-label="Play background music"><span aria-hidden="true">♫</span> <span id="music-label">Play music</span></button><div class="date">Christmas 2026</div></div></header>
+ <div class="layout">
+  <aside class="intro"><div class="eyebrow">For my favorite person</div><h1>All I want for Christmas <em>is you.</em></h1><p>Ja, I made a little Christmas adventure just for you. Five games, little surprises, and all my love.</p><div class="art" aria-hidden="true"><div class="ornament">✳</div><div class="ornament">✦</div><div class="ornament">♥</div></div><p class="note">Made with love, by EJ.</p></aside>
+  <section class="card" aria-label="Christmas adventure"><nav class="progress" id="progress" aria-label="Adventure progress"></nav><div class="screen" id="screen" aria-live="polite"></div></section>
+ </div>
+ <footer class="footer"><span>Just for you, my love. ♥</span><button class="quiet" id="restart" type="button">Start over</button></footer>
+</main>
+<div class="confetti" id="confetti" aria-hidden="true"></div><div class="kiss-shower" id="kiss-shower" aria-hidden="true"></div>
+<audio id="background-music" src="sound.mp3" preload="metadata" loop></audio>
+<script>
+const screen=document.getElementById('screen'),progress=document.getElementById('progress');
+const bgMusic=document.getElementById('background-music'),musicToggle=document.getElementById('music-toggle'),musicLabel=document.getElementById('music-label');
+let musicPreference=null;
+bgMusic.volume=.32;
+function updateMusicLabel(){
+ const playing=!bgMusic.paused&&!bgMusic.ended;
+ musicLabel.textContent=playing?'Pause music':'Play music';
+ musicToggle.setAttribute('aria-pressed',String(playing));
+ musicToggle.setAttribute('aria-label',playing?'Pause background music':'Play background music');
+}
+function playBackgroundMusic(){try{const playback=bgMusic.play();if(playback&&typeof playback.catch==='function')playback.catch(updateMusicLabel)}catch(e){updateMusicLabel()}}
+function startBackgroundMusic(){if(musicPreference===null){musicPreference=true;playBackgroundMusic()}}
+musicToggle.onclick=()=>{if(bgMusic.paused||bgMusic.ended){musicPreference=true;playBackgroundMusic()}else{musicPreference=false;bgMusic.pause()}};
+['play','pause','ended','error'].forEach(event=>bgMusic.addEventListener(event,updateMusicLabel));updateMusicLabel();
+
+const names=['Game 1','Game 2','Game 3','Game 4','Game 5','Letter'];let stage=0,completed=0,opened=false,epoch=0,moveCount=0,selected=[],flipped=[],matched=new Set(),locked=false,slotTries=0,slotResult=null,wheelPrize=null;
+try{const old=JSON.parse(localStorage.getItem('christmas-ja-five-v3')||'null');if(old&&Number.isInteger(old.completed)&&old.completed>=0&&old.completed<=5){completed=old.completed;slotTries=Number.isInteger(old.slotTries)?Math.min(3,Math.max(0,old.slotTries)):0;slotResult=Array.isArray(old.slotResult)&&old.slotResult.length===3&&old.slotResult.every(i=>Number.isInteger(i)&&i>=0&&i<5)?old.slotResult:null;wheelPrize=Number.isInteger(old.wheelPrize)&&old.wheelPrize>=0&&old.wheelPrize<4?old.wheelPrize:null;stage=completed===5?6:0;}}catch(e){}
+function persist(){try{localStorage.setItem('christmas-ja-five-v3',JSON.stringify({completed,slotTries,slotResult,wheelPrize}));}catch(e){}}
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function snow(){for(let i=0;i<34;i++){const s=document.createElement('span');const size=2+Math.random()*4;s.style.cssText='width:'+size+'px;height:'+size+'px;left:'+Math.random()*100+'%;animation-duration:'+(8+Math.random()*13)+'s;animation-delay:'+(-Math.random()*20)+'s';document.querySelector('.snow').append(s)}}snow();
+function confetti(){const div=document.getElementById('confetti');div.innerHTML='';for(let i=0;i<44;i++){const t=document.createElement('i');t.style.cssText='left:'+Math.random()*100+'%;background:'+['#f7d597','#b74c4f','#fcf3da','#70a789'][i%4]+';--dx:'+((Math.random()-.5)*200)+'px;animation-delay:'+Math.random()*.25+'s';div.append(t)}setTimeout(()=>div.innerHTML='',3000)}
+function renderProgress(){progress.innerHTML=names.map((n,i)=>'<span class="step '+(i<completed?'done':stage===i+1?'current':'')+'" '+(stage===i+1?'aria-current="step"':'')+'><i>'+(i<completed?'✓':i===5?'♥':i+1)+'</i>'+n+'</span>').join('<span class="track"></span>');}
+function show(n){stopMemoryTimer();epoch++;stage=n;renderProgress();if(n===0)welcome();if(n===1)memoryStart();if(n===2)photoStart();if(n===3)wordStart();if(n===4)slotsStart();if(n===5)wheelStart();if(n===6)letterScreen()}
+function welcome(){screen.innerHTML='<div class="kicker">A Christmas surprise</div><div class="gift" aria-hidden="true"><div class="bow"></div><div class="base"></div><div class="lid"></div><div class="ribbon"></div><div class="tag">To: Ja</div></div><h2>One little gift for you</h2><p>Play five little Christmas games to unlock the letter I have waiting for you.</p><button class="button" id="start">'+(completed?'Continue adventure':'Begin adventure')+'</button><div class="hint">No rush. Enjoy every little moment.</div>';document.getElementById('start').onclick=()=>{startBackgroundMusic();show(completed+1)}}
+function finish(n,title,copy){completed=Math.max(completed,n);persist();renderProgress();if(n!==3)confetti();screen.innerHTML='<div class="success">Game '+n+' complete!</div><div class="celebrate" aria-hidden="true">'+(n===3?'😘':'🎁')+'</div><h2>'+title+'</h2><p>'+copy+'</p><button class="button" id="next">'+(n===5?'Go to your letter':'Next game')+'</button>';document.getElementById('next').onclick=()=>show(n+1)}
+const ornaments=['🎄','⭐','🔔','🎁','🧦','❄️'];let cards=[],memoryTimer=null,memoryDeadline=0,memoryRound=0,memoryEnded=false;
+function stopMemoryTimer(){if(memoryTimer!==null){clearInterval(memoryTimer);memoryTimer=null}}
+function memoryStart(){
+ stopMemoryTimer();memoryRound++;memoryDeadline=0;memoryEnded=false;
+ cards=shuffle([...ornaments,...ornaments]);flipped=[];matched=new Set();locked=false;moveCount=0;
+ screen.innerHTML='<div class="kicker">Game 1 of 5</div><h2>Match the ornaments</h2><p>Find all six matching pairs in 30 seconds. The timer starts when you tap the first tile.</p><div class="memory-timer" aria-label="Time remaining"><span>Time left</span><strong id="memory-clock">30s</strong><div class="timer-track"><div id="timer-bar"></div></div></div><div class="memory" id="memory"></div><div class="hint" id="memory-status" role="status"></div>';
+ memoryRender();
+}
+function memoryRender(){
+ const g=document.getElementById('memory');if(!g)return;g.innerHTML=cards.map((x,i)=>{let m=matched.has(i),o=flipped.includes(i),s=m||o;return '<button class="tile '+(m?'match':o?'open':'')+'" data-i="'+i+'" '+(s||locked||memoryEnded?'disabled':'')+' aria-label="'+(s?'Tile '+(i+1)+', '+x+(m?', matched':''):'Hidden ornament '+(i+1))+'">'+(s?x:'<span class="back">✳</span>')+'</button>'}).join('');
+ g.querySelectorAll('button').forEach(b=>b.onclick=()=>flip(+b.dataset.i));
+ document.getElementById('memory-status').textContent=matched.size/2+' / 6 pairs found · '+moveCount+' moves'
+}
+function updateMemoryClock(){
+ if(!memoryDeadline||memoryEnded)return;
+ const ms=Math.max(0,memoryDeadline-Date.now()),seconds=Math.ceil(ms/1000);
+ const clock=document.getElementById('memory-clock'),bar=document.getElementById('timer-bar');
+ if(clock){clock.textContent=seconds+'s';clock.classList.toggle('urgent',seconds<=10)}
+ if(bar)bar.style.width=(100*ms/30000)+'%';
+ if(ms===0)memoryGameOver();
+}
+function startMemoryTimer(){memoryDeadline=Date.now()+30000;memoryTimer=setInterval(updateMemoryClock,200);updateMemoryClock()}
+function memoryGameOver(){
+ if(memoryEnded||stage!==1)return;memoryEnded=true;locked=true;stopMemoryTimer();
+ const run=epoch,round=memoryRound;
+ screen.innerHTML='<div class="kicker">Game 1 of 5</div><div class="celebrate" aria-hidden="true">⏳</div><h2>Game over!</h2><p>Time is up, Love! You found '+(matched.size/2)+' out of 6 pairs. Your board will reset in a moment.</p><button class="button" id="memory-retry">Try again now</button>';
+ document.getElementById('memory-retry').onclick=memoryStart;
+ setTimeout(()=>{if(epoch===run&&stage===1&&memoryRound===round&&memoryEnded)memoryStart()},3000);
+}
+function flip(i){
+ if(locked||memoryEnded||matched.has(i)||flipped.includes(i))return;
+ if(memoryDeadline&&Date.now()>=memoryDeadline){memoryGameOver();return}
+ if(!memoryDeadline)startMemoryTimer();
+ flipped.push(i);
+ if(flipped.length===1){memoryRender();return}
+ moveCount++;locked=true;
+ const [a,b]=flipped,winning=cards[a]===cards[b]&&matched.size===10;
+ if(winning)stopMemoryTimer();
+ memoryRender();const run=epoch,round=memoryRound;
+ setTimeout(()=>{
+  if(stage!==1||epoch!==run||memoryRound!==round||memoryEnded)return;
+  if(!winning&&memoryDeadline&&Date.now()>=memoryDeadline){memoryGameOver();return}
+  if(cards[a]===cards[b]){matched.add(a);matched.add(b)}
+  flipped=[];locked=false;memoryRender();
+  if(matched.size===12){memoryEnded=true;stopMemoryTimer();finish(1,'You found every pair!','Some things are simply meant to go together. Just like us.')}
+ },650)
+}
+const PHOTO='dumaguete.webp';
+let pieces=[],photoSelected=-1,photoMoves=0,photoHint=false;
+function photoStart(){
+ pieces=shuffle(Array.from({length:16},(_,i)=>i));if(pieces.every((x,i)=>x===i)){[pieces[0],pieces[1]]=[pieces[1],pieces[0]]}
+ photoSelected=-1;photoMoves=0;photoHint=false;
+ screen.innerHTML='<div class="kicker">Game 2 of 5</div><h2>Pieces of us</h2><p>Tap any two pieces to swap them and put our Dumaguete photo back together.</p><div class="photo-area"><div class="photo-puzzle" id="photo-puzzle" aria-label="4 by 4 photo puzzle"></div><div class="photo-reference"><img src="'+PHOTO+'" alt="Our Dumaguete photo, puzzle reference"><span>Reference</span><button class="small-btn" id="photo-hint">Show hints</button></div></div><div class="hint" id="photo-status" role="status"></div>';
+ document.getElementById('photo-hint').onclick=()=>{photoHint=!photoHint;photoRender()};
+ photoRender();
+}
+function photoRender(){
+ const grid=document.getElementById('photo-puzzle');if(!grid)return;
+ grid.innerHTML=pieces.map((piece,i)=>'<button class="photo-tile '+(photoSelected===i?'selected':'')+'" data-piece="'+i+'" aria-label="Puzzle piece in position '+(i+1)+(photoHint?', belongs in position '+(piece+1):'')+'" aria-pressed="'+(photoSelected===i)+'" ><i class="photo-piece" style="left:'+(-(piece%4)*100)+'%;top:'+(-Math.floor(piece/4)*100)+'%"></i>'+(photoHint?'<span>'+String(piece+1)+'</span>':'')+'</button>').join('');
+ grid.querySelectorAll('button').forEach(b=>b.onclick=()=>swapPhoto(+b.dataset.piece));
+ document.getElementById('photo-hint').textContent=photoHint?'Hide hints':'Show hints';
+ document.getElementById('photo-status').textContent=pieces.filter((x,i)=>x===i).length+' / 16 pieces in place · '+photoMoves+' swaps';
+}
+function swapPhoto(i){
+ if(photoSelected===i){photoSelected=-1;photoRender();return}
+ if(photoSelected<0){photoSelected=i;photoRender();return}
+ [pieces[i],pieces[photoSelected]]=[pieces[photoSelected],pieces[i]];photoSelected=-1;photoMoves++;
+ photoRender();
+ if(pieces.every((x,i)=>x===i)){
+  const run=epoch;
+  document.querySelectorAll('.photo-tile').forEach(b=>b.disabled=true);
+  setTimeout(()=>{if(epoch===run&&stage===2)finish(2,'Picture perfect!','My favorite memories are the ones I get to share with you.');},550)
+ }
+}
+const secretWord='HEART';
+let guesses=[],wordInput='',wordOver=false,letterStates={};
+function gradeGuess(guess,target=secretWord){
+ const result=Array(5).fill('absent'),remaining={};
+ for(let i=0;i<5;i++){
+  if(guess[i]===target[i])result[i]='exact';
+  else remaining[target[i]]=(remaining[target[i]]||0)+1;
+ }
+ for(let i=0;i<5;i++)if(result[i]!=='exact'&&(remaining[guess[i]]||0)>0){result[i]='present';remaining[guess[i]]--}
+ return result;
+}
+function wordStart(){
+ guesses=[];wordInput='';wordOver=false;letterStates={};
+ screen.innerHTML='<div class="kicker">Game 3 of 5</div><h2>Guess my secret word</h2><p>Find the five-letter word in six guesses. No time limit! A little hint: it beats for you.</p><div class="word-grid" id="word-grid" aria-label="Six guesses of five letters"></div><div class="word-legend"><span><i class="exact"></i> Right spot</span><span><i class="present"></i> Wrong spot</span><span><i class="absent"></i> Not in word</span></div><div id="word-keyboard" class="word-keyboard" aria-label="On-screen keyboard"></div><div class="hint word-status" id="word-status" role="status">Enter a five-letter guess.</div><button class="button secondary" id="word-retry" hidden>Try again</button>';
+ document.getElementById('word-retry').onclick=wordStart;
+ wordRender();
+}
+function wordRender(){
+ const grid=document.getElementById('word-grid');if(!grid)return;
+ grid.innerHTML=Array.from({length:6},(_,row)=>Array.from({length:5},(_,col)=>{
+ let old=guesses[row],value=old?old.guess[col]:row===guesses.length?wordInput[col]||'':'',kind=old?old.grade[col]:'';
+ return '<div class="word-cell '+kind+(row===guesses.length&&!wordOver?' active':'')+(value?' filled':'')+'" aria-label="Guess '+(row+1)+', letter '+(col+1)+': '+(value||'empty')+(kind?', '+({exact:'correct position',present:'in word, wrong position',absent:'not in word'}[kind]):'')+'">'+value+'</div>';
+ }).join('')).join('');
+ const rows=['QWERTYUIOP','ASDFGHJKL','ZXCVBNM'];
+ document.getElementById('word-keyboard').innerHTML=rows.map((row,i)=>'<div class="key-row">'+(i===2?'<button class="word-key action-key" data-key="ENTER" aria-label="Submit guess" '+(wordOver?'disabled':'')+'>Enter</button>':'')+[...row].map(letter=>'<button class="word-key '+(letterStates[letter]||'')+'" data-key="'+letter+'" '+(wordOver?'disabled':'')+'>'+letter+'</button>').join('')+(i===2?'<button class="word-key action-key" data-key="BACKSPACE" aria-label="Delete last letter" '+(wordOver?'disabled':'')+'>⌫</button>':'')+'</div>').join('');
+ screen.querySelectorAll('[data-key]').forEach(btn=>btn.onclick=()=>wordKey(btn.dataset.key));
+}
+function wordKey(key){
+ if(stage!==3||wordOver)return;
+ const status=document.getElementById('word-status');
+ if(key==='BACKSPACE'){wordInput=wordInput.slice(0,-1);status.textContent='Enter a five-letter guess.';wordRender();return}
+ if(key!=='ENTER'){
+  if(/^[A-Z]$/.test(key)&&wordInput.length<5){wordInput+=key;wordRender()}return
+ }
+ if(wordInput.length!==5){status.textContent='Enter all five letters first.';return}
+ const guess=wordInput,grade=gradeGuess(guess),priority={absent:1,present:2,exact:3};
+ guesses.push({guess,grade});
+ grade.forEach((state,i)=>{if(!letterStates[guess[i]]||priority[state]>priority[letterStates[guess[i]]])letterStates[guess[i]]=state});
+ wordInput='';
+ if(guess===secretWord){
+  wordOver=true;wordRender();status.textContent='HEART! You found the word, Love! 😘';emojiShower(['😘','💋']);const run=epoch;
+  setTimeout(()=>{if(epoch===run&&stage===3)finish(3,'You have my heart!','You solved my little wish. Two sweet surprises are still waiting for you.')},700);return
+ }
+ if(guesses.length===6){wordOver=true;wordRender();status.textContent='Try again, Love! Think of what beats in your chest.';document.getElementById('word-retry').hidden=false;return}
+ wordRender();status.textContent=(6-guesses.length)+' guesses left. '+(guesses.length>=3?'Hint: it is the symbol of love.':'Keep going, Love!');
+}
+document.addEventListener('keydown',e=>{
+ if(stage!==3||wordOver||e.ctrlKey||e.metaKey||e.altKey||e.target?.matches?.('input,textarea,[contenteditable]'))return;
+ const key=e.key.toUpperCase();
+ if(key==='BACKSPACE'||key==='ENTER'||/^[A-Z]$/.test(key)){e.preventDefault();wordKey(key)}
+});
+const icons=[
+ {name:'Coffee',emoji:'☕',html:'<span class="reel-emoji">☕</span>'},
+ {name:'Kiss',emoji:'😘',html:'<span class="reel-emoji">😘</span>'},
+ {name:'Shirt',emoji:'👕',html:'<span class="reel-emoji">👕</span>'},
+ {name:'Gift',emoji:'🎁',html:'<span class="reel-emoji">🎁</span>'},
+ {name:'Hug',emoji:'🤗',html:'<span class="reel-emoji">🤗</span>'}
+];
+const randomIcon=()=>Math.floor(Math.random()*icons.length);
+let slotBusy=false,slotWon=false;
+function reelMarkup(id){return '<div class="reel" aria-label="'+icons[id].name+'">'+icons[id].html+'</div>'}
+function slotsStart(){
+ slotBusy=false;slotWon=false;
+ screen.innerHTML='<div class="kicker">Game 4 of 5</div><h2>Lucky in love</h2><p>Spin the reels and match three identical icons. You have up to three tries, with a little Christmas magic on the last spin.</p><div class="slot-machine"><div class="lights">✦ ✦ ✦</div><div class="reels" id="reels">'+[0,1,2].map(reelMarkup).join('')+'</div><div class="slot-dots" id="slot-dots"></div></div><button class="button" id="slot-spin">Spin roulette</button><div class="hint" id="slot-status" role="status">3 tries remaining</div>';
+ document.getElementById('slot-spin').onclick=spinSlots;slotDots();if(slotResult){document.getElementById('reels').innerHTML=slotResult.map(reelMarkup).join('');if(slotResult.every(x=>x===slotResult[0]))markSlotWin(slotResult);else document.getElementById('slot-status').textContent=(3-slotTries)+' tries remaining';}
+}
+function slotDots(){document.getElementById('slot-dots').innerHTML=Array.from({length:3},(_,i)=>'<i class="'+(i<slotTries?'used':'')+'"></i>').join('')}
+function spinSlots(){
+ if(slotBusy||slotWon||slotTries>=3)return;
+ slotBusy=true;slotTries++;slotDots();
+ const btn=document.getElementById('slot-spin'),reels=document.getElementById('reels'),status=document.getElementById('slot-status'),run=epoch;
+ btn.disabled=true;status.textContent='Spinning…';reels.classList.add('rolling');
+ let results=Array.from({length:3},randomIcon);
+ if(slotTries===3){const lucky=randomIcon();results=[lucky,lucky,lucky]}slotResult=results;persist();
+ let tick=0;
+ const timer=setInterval(()=>{
+  if(epoch!==run||stage!==4){clearInterval(timer);return}
+  if(++tick<13){reels.innerHTML=Array.from({length:3},randomIcon).map(reelMarkup).join('');return}
+  clearInterval(timer);reels.classList.remove('rolling');reels.innerHTML=results.map(reelMarkup).join('');
+  slotBusy=false;
+  if(results.every(x=>x===results[0])){markSlotWin(results);}
+  else{btn.disabled=false;status.textContent=(3-slotTries)+' '+(3-slotTries===1?'try':'tries')+' remaining. Try again, Love!'}
+ },80);
+}
+function markSlotWin(results){
+ slotWon=true;completed=Math.max(4,completed);persist();renderProgress();
+ const winner=icons[results[0]],status=document.getElementById('slot-status'),btn=document.getElementById('slot-spin');
+ status.innerHTML='<strong class="kiss-win">You won the jackpot!</strong><br>'+winner.emoji+' '+winner.name+' × 3 '+winner.emoji;
+ btn.textContent='Next game';btn.disabled=false;emojiShower([winner.emoji]);btn.onclick=()=>show(5)
+}
+const prizes=[
+ {label:'Coffee',icon:'☕',copy:'Coffee date, on me!'},
+ {label:'Date with Me',icon:'😊',copy:'You and me. A little date, just for us!'},
+ {label:'Thank you',icon:'💌',copy:'Thank you for being my favorite person.'},
+ {label:'Kiss',icon:'😘',copy:'One sweet kiss, redeemable anytime.'}
+];
+let wheelBusy=false,wheelDone=false;
+function wheelStart(){
+ wheelBusy=false;wheelDone=false;
+ screen.innerHTML='<div class="kicker">Game 5 of 5</div><h2>A gift from me</h2><p>Give the wheel a spin to reveal your little Christmas reward.</p><div class="wheel-wrap"><div class="wheel-pointer" aria-hidden="true"></div><div class="wheel" id="wheel">'+prizes.map((p,i)=>'<div class="wheel-label wheel-label-'+i+'"><span>'+p.icon+'</span><b>'+p.label+'</b></div>').join('')+'<div class="hub">♥</div></div></div><button class="button" id="wheel-spin">Spin for a gift</button><div class="hint" id="wheel-status" role="status">One spin, one little surprise.</div>';
+ document.getElementById('wheel-spin').onclick=spinWheel;
+ if(wheelPrize!==null){document.getElementById('wheel').style.transition='none';document.getElementById('wheel').style.transform='rotate(90deg)';showClaimButton(wheelPrize)}
+}
+let showerId=0;
+function emojiShower(emojis){
+ const run=++showerId,box=document.getElementById('kiss-shower');box.innerHTML='';
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ for(let i=0;i<64;i++){
+  const k=document.createElement('span');k.textContent=emojis[i%emojis.length];
+  k.style.cssText='left:'+Math.random()*100+'%;font-size:'+(24+Math.random()*29)+'px;--drift:'+((Math.random()-.5)*220)+'px;--turn:'+(Math.random()*440-220)+'deg;animation-duration:'+(2.5+Math.random()*2)+'s;animation-delay:'+(Math.random()*1.4)+'s';
+  box.append(k);
+ }
+ setTimeout(()=>{if(run===showerId)box.innerHTML=''},6500);
+}
+function showClaimButton(idx){
+ wheelBusy=false;wheelDone=true;wheelPrize=idx;persist();
+ const btn=document.getElementById('wheel-spin'),status=document.getElementById('wheel-status');
+ status.innerHTML='<strong class="kiss-win">'+prizes[idx].icon+' You landed on '+prizes[idx].label+'!</strong><br>Claim your little Christmas surprise.';
+ btn.textContent='Claim Your Prize';btn.disabled=false;btn.onclick=()=>claimPrize(idx);
+}
+function claimPrize(idx){
+ if(stage!==5||completed>=5||!wheelDone||wheelPrize!==idx)return;
+ completed=5;persist();renderProgress();
+ const btn=document.getElementById('wheel-spin'),status=document.getElementById('wheel-status');
+ status.innerHTML='<strong class="kiss-win">😘 You won a kiss!</strong><br>A shower of kisses for my Ja! 💋';
+ emojiShower(['😘','💋']);
+ btn.textContent='Continue to your letter';btn.disabled=false;btn.onclick=()=>show(6)
+}
+function spinWheel(){
+ if(wheelBusy||wheelDone)return;wheelBusy=true;
+ const run=epoch,idx=3,wheel=document.getElementById('wheel'),btn=document.getElementById('wheel-spin'),status=document.getElementById('wheel-status');
+ const finalAngle=360*6+90,reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ btn.disabled=true;status.textContent='Spinning…';
+ function reveal(){if(epoch!==run||stage!==5)return;showClaimButton(idx)}
+ if(reduced){wheel.style.transform='rotate('+finalAngle+'deg)';setTimeout(reveal,20);return}
+ wheel.style.transition='transform 4.1s cubic-bezier(.09,.72,.13,1)';
+ wheel.style.transform='rotate('+(finalAngle+40)+'deg)';
+ setTimeout(()=>{
+  if(epoch!==run||stage!==5)return;
+  status.textContent='Wait… just a little more! 💗';
+  wheel.style.transition='transform .72s cubic-bezier(.19,.78,.32,1)';
+  wheel.style.transform='rotate('+finalAngle+'deg)';
+  setTimeout(reveal,800);
+ },4150);
+}
+function letterScreen(){
+ if(completed<5){show(completed+1);return}
+ screen.innerHTML='<div class="kicker">Five games complete</div><div class="envelope" aria-hidden="true"></div><h2>To my dearest Ja</h2><p>A little letter for our first Christmas together.</p>'+(wheelPrize!==null?'<div class="reward" aria-label="Your gift">'+prizes[wheelPrize].icon+' Your gift: '+prizes[wheelPrize].label+'</div>':'')+'<button class="button" id="open">Open your letter</button>';
+ document.getElementById('open').onclick=()=>{
+  opened=true;confetti();
+  screen.innerHTML=`<div class="kicker">A Christmas letter</div><h2>Merry Christmas, my love!</h2><div class="letterpaper">
+  <p class="salutation"><strong>Hi, Love!</strong></p>
+  <p>Merry Christmas! This is our first Christmas together. Imagine mo ’yon! Hindi na tayo mag-isa. ❤️</p>
+  <p>I just want to say na I'm so grateful na ikaw ang naging partner ko. We may have our differences and misunderstandings, but we still choose one another. I love how we always choose to work things out and make our relationship healthier and stronger.</p>
+  <p>Thank you sa pagmamahal, sa pasensya, sa pag-intindi, at sa pagtitiyaga. Alam kong hindi ako laging madaling intindihin, but please know that I always want to give my best PARA SA’YO, PARA SA ATIN. I'm willing to learn, improve, and grow with you.</p>
+  <p>Thank you for making even the simplest moments special. Sa mga kwentuhan, tawanan, kulitan, lambingan, at travels – na ikaw lang nakapag inflouence sakin. I'm grateful for everything that we get to experience together.</p>
+  <p>Sana hindi tayo mapagod na piliin, intindihin, at mahalin ang isa't isa. I'm excited for more memories, adventures, and milestones with you.</p>
+  <p>Of all the blessings I've received this year, having you in my life is definitely one of the best.</p>
+  <p>Cheers to our first Christmas together and to many more Christmas na magkasama tayo, Love!</p>
+  <p class="signature"><em>I love you so much, my Loves! ❤️</em></p>
+  </div><button class="button secondary" id="close-letter">Fold the letter</button>`;
+  document.getElementById('close-letter').onclick=()=>{opened=false;letterScreen()};
+ }
+}
+document.getElementById('restart').onclick=()=>{if(completed||stage>0){if(!confirm('Start the Christmas adventure from the beginning?'))return}completed=0;opened=false;slotTries=0;slotResult=null;wheelPrize=null;persist();show(0)};show(stage);
+</script></body></html>
